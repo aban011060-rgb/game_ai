@@ -2,7 +2,13 @@
 
 在随机迷宫里进行一对一人机对战，或观看两种 AI 策略交手。炮弹会反弹，也可能击中发射者。三个本地对手可以离线使用，无需 API 密钥。
 
-## 运行
+## Windows 免安装版
+
+[下载 Windows x64 免安装版（35.8 MiB）](https://github.com/aban011060-rgb/game_ai/releases/download/v1.0.0/ArmorDuel-Windows-x64.zip) · [查看版本说明](https://github.com/aban011060-rgb/game_ai/releases/tag/v1.0.0)
+
+Windows 10 / 11 用户请完整解压，保留同级的 `data` 文件夹，双击 **启动游戏.exe** 即可离线游玩。无需另装 Python、Conda 或 CUDA。免安装版使用全场视野。想训练模型或切换视野，可按下方步骤运行开发版。
+
+## 从源码运行开发版
 
 开发环境使用 Python 3.11。在虚拟环境中安装运行、训练和评测所需的主要依赖，再从项目根目录启动。
 
