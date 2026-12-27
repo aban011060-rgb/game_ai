@@ -1,0 +1,62 @@
+{
+  "algo": "tactical",
+  "policy": "duel-local-v2",
+  "version": "arena-v1",
+  "maps": [
+    "M"
+  ],
+  "seed": 11,
+  "steps": 233472,
+  "obs": 38,
+  "continuous": true,
+  "view": "local",
+  "device": "cpu",
+  "train_limit": 100000000,
+  "actions": "eight headings, regressed turret speed, binary trigger",
+  "reward": {
+    "win": 10,
+    "hit": 2,
+    "contact": -0.02
+  },
+  "imitation": [
+    24576,
+    8192
+  ],
+  "epochs": [
+    18,
+    12
+  ],
+  "styles": [
+    "rule",
+    "chase",
+    "kite"
+  ],
+  "selection": "last",
+  "ppo": {
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "epochs": 4,
+    "batch": 128,
+    "temperature": 2.5,
+    "rollout": 2048,
+    "movement_lr": 0.00018,
+    "critic_lr": 0.001,
+    "entropy": 0.004,
+    "freeze": "gun"
+  },
+  "torch": "2.9.1+cu128",
+  "numpy": "2.4.6",
+  "stage": "combat_ppo",
+  "probe": [
+    -0.4157596885260956,
+    0.9094745083820017,
+    0.0,
+    0.0
+  ],
+  "revision": "v5",
+  "parent": "models/tactical_s11_v4_20261223_144523_261785/step_200704.npz",
+  "search_games": 1728,
+  "total_new_decisions": 90189,
+  "combat_steps": 32768
+}

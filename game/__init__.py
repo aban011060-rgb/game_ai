@@ -1,0 +1,1 @@
+"""Deterministic tank arena."""

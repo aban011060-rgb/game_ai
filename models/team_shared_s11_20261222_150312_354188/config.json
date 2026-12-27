@@ -1,0 +1,26 @@
+{
+  "version": "arena-v1",
+  "seed": 11,
+  "shared": true,
+  "obs": 50,
+  "actions": 30,
+  "net": [
+    128,
+    128
+  ],
+  "steps": 16384,
+  "rollout": 2048,
+  "epochs": 4,
+  "opponent": "rule",
+  "reward": {
+    "win": 10,
+    "hit": 2
+  },
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "clip": 0.2,
+  "entropy": 0.01,
+  "lr": 0.0003,
+  "view": "local",
+  "unit": "team_ticks"
+}

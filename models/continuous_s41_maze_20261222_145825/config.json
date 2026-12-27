@@ -1,0 +1,47 @@
+{
+  "version": "arena-v1",
+  "algo": "ppo",
+  "continuous": true,
+  "pool": false,
+  "seed": 41,
+  "device": "cpu",
+  "steps": 200704,
+  "obs": 38,
+  "maps": [
+    "M"
+  ],
+  "train_seeds": [
+    0,
+    99999999
+  ],
+  "view": "local",
+  "batch_size": 64,
+  "resume": null,
+  "start_at": 0,
+  "checkpoint_interval": 25000,
+  "validation": true,
+  "warmup": 50000,
+  "snapshot_interval": 25000,
+  "algorithm_settings": {
+    "n_steps": 2048
+  },
+  "reward": {
+    "win": 10,
+    "hit": 2,
+    "contact": -0.02
+  },
+  "actions": "xy,omega,trigger",
+  "sb3": "2.8.0",
+  "torch": "2.9.1+cu128",
+  "net": [
+    128,
+    128
+  ],
+  "gamma": 0.99,
+  "lr": 0.0003,
+  "weights": [
+    1,
+    0,
+    0
+  ]
+}
